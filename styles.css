@@ -1,0 +1,15 @@
+.contenedor-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  width: 600px;
+}
+
+.contenido-grid {
+  background-color: #1900ff;
+  color: white;
+  height: 42px;
+  text-align: center;
+  align-content: center;
+  font-size: 32px;
+}
